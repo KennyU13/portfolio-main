@@ -15,8 +15,8 @@ export default function About() {
                   src={HeroImg}
                   className="rounded-[15px] shadow block object-cover aspect-[4/5] w-full"
                   alt="RAKOTONDRAZANDRY Kenny Urvano"
-                  width={1050}
-                  height={1350}
+                  width={1106}
+                  height={1422}
                 />
               </div>
             </div>
