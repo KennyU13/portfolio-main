@@ -240,7 +240,7 @@ const profile = {
 
                 {/* Contact Button */}
                 <a
-                  href={publicAsset("CV.pdf")}
+                  href={`${publicAsset("CV.pdf")}?v=${import.meta.env.VITE_CV_VERSION}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="group relative inline-flex items-center justify-center gap-3 p-0.5 rounded-xl bg-gradient-to-r from-gray-800 to-gray-700 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_0_2rem_-0.5rem_#60A5FA]"
