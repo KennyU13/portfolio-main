@@ -42,13 +42,15 @@ const projects = [
     githubLink: "https://github.com/KennyU13/portfolio-main",
   },
   {
-    title: "PHP_Gestion",
+    title: "Altiora Prest",
     description:
-      "Projet de gestion web construit avec PHP, JavaScript et CSS pour travailler les bases d'une application web dynamique.",
-    image: publicAsset("project-demos/php-gestion.png?v=4"),
-    color: "#777bb4",
-    stack: ["PHP", "JavaScript", "CSS"],
-    githubLink: "https://github.com/KennyU13/PHP_Gestion",
+      "Altiora Connect présente les services de conseil, les formations professionnelles et les solutions numériques du cabinet Altiora Prest.",
+    image: publicAsset("project-demos/altiora-prest.png"),
+    imagePosition: "left center",
+    color: "#c9a33b",
+    stack: ["Next.js", "FastAPI", "PostgreSQL", "RAG"],
+    demoLink: "https://site.altiora-prest.com/",
+    demoLabel: "Voir le site",
   },
   {
     title: "Critical-Path-Method-Manager",
@@ -102,6 +104,7 @@ function ProjectCard({ project, index }) {
           src={project.image}
           alt={project.title}
           className="h-full w-full object-cover"
+          style={{ objectPosition: project.imagePosition }}
         />
         <div
           className="absolute inset-0 opacity-20"
@@ -139,18 +142,20 @@ function ProjectCard({ project, index }) {
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center rounded-lg bg-blue-500 px-4 py-2 font-semibold text-white transition hover:bg-blue-400"
             >
-              Visiter l&apos;app
+              {project.demoLabel ?? "Visiter l'app"}
             </a>
           )}
-          <a
-            href={project.githubLink}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 font-semibold text-blue-300 hover:text-blue-200"
-          >
-            Voir le code
-            <span aria-hidden="true">-&gt;</span>
-          </a>
+          {project.githubLink && (
+            <a
+              href={project.githubLink}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 font-semibold text-blue-300 hover:text-blue-200"
+            >
+              Voir le code
+              <span aria-hidden="true">-&gt;</span>
+            </a>
+          )}
         </div>
       </div>
     </motion.article>
@@ -162,10 +167,12 @@ ProjectCard.propTypes = {
     title: PropTypes.string.isRequired,
     description: PropTypes.string.isRequired,
     image: PropTypes.string.isRequired,
+    imagePosition: PropTypes.string,
     color: PropTypes.string.isRequired,
     stack: PropTypes.arrayOf(PropTypes.string).isRequired,
-    githubLink: PropTypes.string.isRequired,
+    githubLink: PropTypes.string,
     demoLink: PropTypes.string,
+    demoLabel: PropTypes.string,
   }).isRequired,
   index: PropTypes.number.isRequired,
 };
