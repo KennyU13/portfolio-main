@@ -54,6 +54,14 @@ const ExperienceCard = ({
 const ExperienceSection = () => {
   const experiences = [
     {
+      icon: Code2,
+      title: "Stage de fin d’études – Plateforme Altiora Connect",
+      company: "Altiora Prest",
+      period: "2025–2026 · 4 mois",
+      description:
+        "Développement et mise en production d’une plateforme web présentant les expertises et les formations du cabinet. Intégration d’un assistant conversationnel RAG, d’un formulaire de contact et de QR codes dynamiques avec Next.js, FastAPI et PostgreSQL.",
+    },
+    {
       icon: Network,
       title: "Developpeur FullStack - MiniSocialNetwork",
       company: "Projet academique - BackMiniSocialNetwork",
@@ -64,10 +72,10 @@ const ExperienceSection = () => {
     {
       icon: Layers,
       title: "Projet academique - Pipeline CI/CD",
-      company: "Application web Flask + PostgreSQL",
-      period: "2026",
+      company: "Application web Flask",
+      period: "2025–2026",
       description:
-        "Mise en place d'une chaine CI/CD complete pour une application web simple : push GitHub, webhook Jenkins, analyse SonarQube, build Docker, push vers Nexus, deploiement Docker Compose et notification de fin de pipeline. Stack : Python, Flask, PostgreSQL, Docker, Jenkins, GitHub, SonarQube, Nexus.",
+        "Mise en place d’un pipeline CI/CD avec Jenkins pour une application Flask testée en TDD. Les images Docker sont stockées dans un registre local et l’application est déployée sur Kubernetes.",
     },
     {
       icon: Code2,

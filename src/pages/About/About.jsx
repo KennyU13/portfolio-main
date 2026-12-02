@@ -6,7 +6,7 @@ export default function About() {
       <section id="about" className="py-16 md:py-32  text-white bg-[#04081A]">
         <div className="mx-auto max-w-5xl space-y-8 px-6 md:space-y-16">
           <h2 className="relative z-10 max-w-xl text-4xl font-medium lg:text-5xl text-white">
-            Developpeur FullStack, rigoureux et oriente solutions
+            Développeur Web & Mobile, rigoureux et orienté solutions
           </h2>
           <div className="grid gap-6 sm:grid-cols-2 md:gap-12 lg:gap-24">
             <div className="relative mb-6 sm:mb-0">
@@ -23,15 +23,10 @@ export default function About() {
 
             <div className="relative space-y-4">
               <p className="text-white">
-                Je suis RAKOTONDRAZANDRY Kenny Urvano, developpeur FullStack et
-                etudiant en Master Genie Logiciel et Bases de Donnees a l Ecole
-                Nationale d Informatique de Fianarantsoa.{" "}
-                <span className="font-bold text-white">
-                  J aime concevoir des interfaces propres et des backends
-                  structures
-                </span>
-                , avec une attention particuliere aux besoins reels des
-                utilisateurs.
+                Je suis RAKOTONDRAZANDRY Kenny Urvano, développeur Web & Mobile.
+                Je suis diplômé d’un master professionnel en informatique,
+                parcours Ingénierie logicielle et systèmes d’information,
+                obtenu à l’École Nationale d’Informatique de Fianarantsoa.
               </p>
               <p className="text-white">
                 Mes projets couvrent ReactJS, VueJS, Node/Express, MySQL,
@@ -54,7 +49,7 @@ export default function About() {
                       Kenny Urvano
                     </cite>
                     <span className="text-white">
-                      Developpeur FullStack - Fianarantsoa, Madagascar
+                      Développeur Web & Mobile - Fianarantsoa, Madagascar
                     </span>
                   </div>
                 </blockquote>

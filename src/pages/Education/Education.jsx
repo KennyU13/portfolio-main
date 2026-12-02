@@ -8,31 +8,31 @@ const EducationSection = () => {
 
   const educationData = [
     {
-      degree: "Master 2 - Genie Logiciel et Bases de Donnees",
+      degree: "Master 2 – Ingénierie logicielle et systèmes d’information",
       school: "Ecole Nationale d'Informatique, Fianarantsoa",
       mascot: "M2",
-      year: "Depuis 2025",
-      achievements: ["Formation en cours", "Specialisation GLBD"],
+      year: "2025–2026",
+      achievements: ["Master professionnel en informatique obtenu"],
       skills: ["Architecture logicielle", "Methode agile", "DevOps", "CI/CD", "Docker", "Gestion de projet logiciel", "Qualité logicielle"],
       description:
-        "Approfondissement des pratiques de conception, developpement, bases de donnees et conduite de projets informatiques.",
+        "Mémoire sur une plateforme web intelligente avec un assistant conversationnel RAG et des QR codes dynamiques.",
     },
     {
-      degree: "Master 1 - Genie Logiciel et Bases de Donnees",
+      degree: "Master 1 – Ingénierie logicielle et systèmes d’information",
       school: "Ecole Nationale d'Informatique, Fianarantsoa",
       mascot: "M1",
-      year: "2024 - 2025",
-      achievements: ["Cycle Master", "Parcours GLBD"],
+      year: "2024–2025",
+      achievements: ["Première année du master"],
       skills: ["JavaScript", "Java", "Spring Boot", "Modelisation", "Developpement web", "Bases de donnees"],
       description:
         "Renforcement des bases en developpement logiciel, analyse, modelisation et gestion de donnees.",
     },
     {
-      degree: "Licence - Genie Logiciel et Bases de Donnees",
+      degree: "Licence professionnelle en génie logiciel et bases de données",
       school: "Ecole Nationale d'Informatique, Fianarantsoa",
       mascot: "L3",
-      year: "2021 - 2024",
-      achievements: ["Diplome de licence", "Projets web pratiques"],
+      year: "2021–2024",
+      achievements: ["Mention Bien", "Projets web pratiques"],
       skills: ["HTML5", "CSS3", "VueJS", "Developpement web", "Modelisation", "Conception UML", "Bases de donnees"],
       description:
         "Acquisition des fondamentaux du genie logiciel, du developpement web et des bases de donnees relationnelles.",

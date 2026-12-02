@@ -43,8 +43,8 @@ const GridBackground = () => {
 
 export default function Hero() {
   const words = [
-    "Developpeur FullStack",
-    "Master Genie Logiciel",
+    "Développeur Web & Mobile",
+    "Master professionnel en informatique",
     "ReactJS, VueJS & Node/Express",
     "Bases de donnees SQL",
   ];
@@ -52,7 +52,7 @@ export default function Hero() {
   const [code] = useState(`
 const profile = {
     name: 'RAKOTONDRAZANDRY Kenny Urvano',
-    title: 'Developpeur FullStack | Genie Logiciel & Bases de Donnees',
+    title: 'Développeur Web & Mobile',
     skills: [
         'VueJS', 'ReactJS', 'Express.JS',
         'HTML5', 'CSS3', 'Bootstrap',
@@ -64,7 +64,7 @@ const profile = {
     rigorous: true,
     quickLearner: true,
     problemSolver: true,
-    education: 'Master 2 en cours',
+    education: 'Master professionnel en informatique obtenu en 2026',
     hireable: function() {
         return (
             this.teamPlayer &&
@@ -215,9 +215,9 @@ const profile = {
               {/* Description */}
               <div className="relative mb-8 sm:mb-12 max-w-xl">
                 <p className="text-base sm:text-xl text-gray-300/90 leading-relaxed">
-                  Developpeur FullStack en Master Genie Logiciel, je transforme
-                  des besoins metier en applications web claires, utiles et
-                  maintenables.
+                  Développeur Web & Mobile, diplômé d’un master professionnel en
+                  informatique, je conçois des applications web et mobiles adaptées
+                  aux besoins des utilisateurs.
                 </p>
               </div>
 
