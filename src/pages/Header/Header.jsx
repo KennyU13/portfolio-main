@@ -9,31 +9,27 @@ import {
   FaBars,
 } from "react-icons/fa";
 import { Link, useLocation } from "react-router-dom";
+import { portfolioRoutes } from "@/routes";
 
 export default function Header() {
   const location = useLocation();
-  const [activeLink, setActiveLink] = useState(() => {
-    const path = location.pathname.substring(1) || "home";
-    return path;
-  });
+  const activePath = location.pathname.replace(/\/+$/, "") || portfolioRoutes.home;
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const navLinks = [
-    { id: "home", icon: FaHome, text: "Home", path: "/" },
-    { id: "skills", icon: FaCode, text: "Skills", path: "/skills" },
+    { icon: FaHome, text: "Home", path: portfolioRoutes.home },
+    { icon: FaCode, text: "Skills", path: portfolioRoutes.skills },
     {
-      id: "experience",
       icon: FaBriefcase,
       text: "Experience",
-      path: "/experience",
+      path: portfolioRoutes.experience,
     },
     {
-      id: "education",
       icon: FaGraduationCap,
       text: "Education",
-      path: "/education",
+      path: portfolioRoutes.education,
     },
-    { id: "projects", icon: FaLaptopCode, text: "Projects", path: "/projects" },
-    { id: "contact", icon: FaEnvelope, text: "Contact", path: "/contact" },
+    { icon: FaLaptopCode, text: "Projects", path: portfolioRoutes.projects },
+    { icon: FaEnvelope, text: "Contact", path: portfolioRoutes.contact },
   ];
 
   return (
@@ -43,7 +39,7 @@ export default function Header() {
           <nav className="bg-gray-900/90 backdrop-blur-md md:rounded-full px-4 md:px-6 py-2.5">
             {/* Mobile Menu Button */}
             <div className="flex justify-between items-center md:hidden px-2">
-              <Link to="/" className="text-white font-bold">Kenny Urvano</Link>
+              <Link to={portfolioRoutes.home} className="text-white font-bold">Kenny Urvano</Link>
               <button 
                 onClick={() => setIsMenuOpen(!isMenuOpen)}
                 className="text-white p-2"
@@ -55,19 +51,16 @@ export default function Header() {
             {/* Navigation Links */}
             <div className={`${isMenuOpen ? 'block' : 'hidden'} md:block`}>
               <div className="flex flex-col md:flex-row md:items-center gap-2 md:gap-1 lg:gap-2 py-4 md:py-0">
-                {navLinks.map(({ id, icon: Icon, text, path }) => (
+                {navLinks.map(({ icon: Icon, text, path }) => (
                   <Link
-                    key={id}
+                    key={path}
                     to={path}
-                    onClick={() => {
-                      setActiveLink(id);
-                      setIsMenuOpen(false);
-                    }}
+                    onClick={() => setIsMenuOpen(false)}
                     className={`px-3 py-2 md:py-1.5 rounded-lg md:rounded-full text-sm font-medium
                       transition-all duration-300 flex items-center gap-2
                       hover:bg-white/10 
                       ${
-                        activeLink === id
+                        activePath === path
                           ? "bg-white/15 text-white"
                           : "text-gray-300 hover:text-white"
                       }
@@ -75,7 +68,7 @@ export default function Header() {
                   >
                     <Icon
                       className={`text-base ${
-                        activeLink === id ? "scale-110" : ""
+                        activePath === path ? "scale-110" : ""
                       }`}
                     />
                     <span className="inline">{text}</span>

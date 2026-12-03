@@ -5,10 +5,11 @@ import { publicAsset } from "@/lib/utils";
 
 const projects = [
   {
-    title: "Notes App Fullstack",
+    title: "Notes App",
     description:
       "Application de gestion de notes personnelles en monorepo avec API REST NestJS, PostgreSQL, Prisma, JWT, Swagger, React 18, Vite, TypeScript, Tailwind CSS et Zustand.",
-    image: publicAsset("project-demos/notes-app-fullstack.png?v=5"),
+    image: publicAsset("project-demos/notes-app-fullstack.png?v=6"),
+    imagePosition: "left top",
     color: "#5196fd",
     stack: ["NestJS", "React", "PostgreSQL", "Prisma", "Docker"],
     githubLink: "https://github.com/KennyU13/notes-app-fullstack",
